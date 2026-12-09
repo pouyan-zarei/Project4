@@ -1,32 +1,28 @@
-﻿Console.Clear();
-Console.Write("Month: ");
-var month = Convert.ToInt32(Console.ReadLine());
-if (month > 12 || month < 1)
+﻿//This program get the number of a month and give the number of days
+Console.Clear();
+Console.Write("Month number:  ");
+var number = Convert.ToInt32(Console.ReadLine());
+if (number > 12 || number < 1)
 {
-    Console.WriteLine("Eror!");
-    Console.Write("Please enter a number from 1 to 12 ");
+    Console.WriteLine("Eror! ");
+    Console.Write("Please enter a number from 1 to 12");
 }
 else
 {
-    if (month <= 3)
+    if (number <= 6)
     {
-        Console.WriteLine("Spring");
+        Console.WriteLine("This month has 31 days");
     }
     else
     {
-        if (month <= 6)
+        if (number != 12) 
         {
-            Console.WriteLine("summer");
+            Console.WriteLine("this month has 30 days");
         }
         else
         {
-            if (month <= 9)
             {
-                Console.WriteLine("autumn");
-            }
-            else
-            {
-                Console.WriteLine("winter");
+                Console.WriteLine("This month has 29 days");
             }
         }
     }
